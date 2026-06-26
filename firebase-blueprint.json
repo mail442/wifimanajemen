@@ -1,0 +1,14 @@
+{
+  "collections": [
+    {
+      "collection_name": "userDatabases",
+      "description": "Stores the entire application state (Database) for each user.",
+      "schema": {
+        "userId": "string",
+        "email": "string",
+        "db": "map"
+      },
+      "indexes": []
+    }
+  ]
+}

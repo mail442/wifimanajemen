@@ -1,0 +1,6 @@
+{
+  "name": "Manajemen Iuran WiFi",
+  "description": "Aplikasi manajemen iuran WiFi bulanan mandiri offline-first untuk mengelola data anggota dan status pembayaran bulanan per tahun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
